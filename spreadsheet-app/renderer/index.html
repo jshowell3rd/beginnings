@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'" />
+<title>Sheets</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="toolbar">
+      <span id="cell-ref">A1</span>
+      <input id="formula-bar" type="text" placeholder="Enter a value or formula, e.g. =SUM(A1:A5)" autocomplete="off" spellcheck="false" />
+      <span id="status"></span>
+    </div>
+    <div id="grid-scroll">
+      <table id="grid"></table>
+    </div>
+  </div>
+  <script src="../src/formulaEngine.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>
